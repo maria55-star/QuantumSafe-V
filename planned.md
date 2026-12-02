@@ -10,6 +10,6 @@ Fiecare mutant e o modificare mica, intr-o copie, a RTL-ului din build/rtl/. Un 
 | M4 | data/rtl/control_path.v:1044 | dout_valid activat cu o stare mai devreme | S01 | aserciunea S01 + scoreboard |
 | M5 | data/rtl/control_path.v:413 | reset_ram = 1'b0 la un header nou (starea nu se sterge) | S02, R14 | doua hash-uri la rand |
 | M6 | data/rtl/control_path.v:1091 | lungimea ramasa scazuta gresit | R11 | numararea cuvintelor (total_words) |
-| M7 | data/rtl/control_path.v:482 | pragul extra_pad rate-6 schimbat in rate-5 | R09 (D06) | vectorii msg135 / msg136 |
+| M7 | data/rtl/control_path.v:482 | pragul extra_pad rate-6 schimbat in rate-5 | R09 (D06) | un mesaj de 1083 de biti (nealiniat la octet). Vectorii actuali msg135/msg136 NU il pot prinde: sunt aliniati la octet si se comporta la fel pentru orice prag intre rate-1 si rate-8. Player-ul trebuie extins pentru lungimi in biti (M2) |
 
 Pana la M2: script `src/run_mutants.py` care aplica fiecare mutant in build/, ruleaza toti vectorii cu seed si scrie `results/kill_matrix.csv`.
