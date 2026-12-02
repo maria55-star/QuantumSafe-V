@@ -1,0 +1,8 @@
+test_empty_known_value (test_ref.TestReference.test_empty_known_value) ... ok
+test_multi_block (test_ref.TestReference.test_multi_block) ... ok
+test_pack_little_endian (test_ref.TestReference.test_pack_little_endian) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

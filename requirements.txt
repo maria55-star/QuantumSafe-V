@@ -1,0 +1,2 @@
+# Doar biblioteca standard Python (hashlib, csv, json, unittest). Nu sunt pachete externe.
+# Testat cu Python 3.12 (de completat cu versiunea fiecarui membru).

@@ -1,0 +1,11 @@
+WARNING: tb/player.v:90: $readmemh(data/vectors/v_msg136.hex): Not enough words in the file for the requested range [0:127].
+word 0 got=33fa7da8 expected=33fa7da8
+word 1 got=44a352f0 expected=44a352f0
+word 2 got=ff897aa3 expected=ff897aa3
+word 3 got=0237edcf expected=0237edcf
+word 4 got=0859489a expected=0859489a
+word 5 got=8466d084 expected=8466d084
+word 6 got=db267458 expected=db267458
+word 7 got=1f3762f5 expected=1f3762f5
+RESULT v_msg136 PASS order=raw total_words=8
+tb/player.v:120: $finish called at 32185000 (1ps)
