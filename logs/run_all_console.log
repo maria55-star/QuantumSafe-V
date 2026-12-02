@@ -1,0 +1,56 @@
+[1/6] Vectori din modelul de referinta (hashlib) + set aleator cu seed
+empty: 0 octeti -> 46b9dd2b0ba88d13...
+abc: 3 octeti -> 483366601360a877...
+word4: 4 octeti -> 48b8d57a5f8c29d0...
+msg64: 64 octeti -> 755e8863a2b2bc06...
+msg135: 135 octeti -> d2fbe0a6ded49450...
+msg136: 136 octeti -> a87dfa33f052a344...
+v_seed2026_0: 30 octeti
+v_seed2026_1: 6 octeti
+v_seed2026_2: 127 octeti
+v_seed2026_3: 135 octeti
+[2/6] Referinta independenta vs hashlib
+empty   agree=True
+abc     agree=True
+word4   agree=True
+msg64   agree=True
+msg135  agree=True
+msg136  agree=True
+toate referintele sunt de acord
+[3/6] Teste unitare
+test_empty_known_value (test_ref.TestReference.test_empty_known_value) ... ok
+test_multi_block (test_ref.TestReference.test_multi_block) ... ok
+test_pack_little_endian (test_ref.TestReference.test_pack_little_endian) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+[4/6] Validarea planului
+rows: 18
+VALID
+[5/6] Corectura de portabilitate (D05) si vector players
+state_ram.v: 4 liste de sensibilitate inlocuite cu @*
+[6/6] Tabelul cu rezultate
+v_abc,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_abc.log
+v_empty,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_empty.log
+v_msg135,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg135.log
+v_msg136,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg136.log
+v_msg64,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg64.log
+v_seed2026_0,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_0.log
+v_seed2026_1,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_1.log
+v_seed2026_2,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_2.log
+v_seed2026_3,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_3.log
+v_word4,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_word4.log
+v_abc,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_abc.log
+v_empty,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_empty.log
+v_msg135,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg135.log
+v_msg136,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg136.log
+v_msg64,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg64.log
+v_seed2026_0,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_0.log
+v_seed2026_1,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_1.log
+v_seed2026_2,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_2.log
+v_seed2026_3,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_3.log
+v_word4,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_word4.log
+-> results/players_m1.csv (20 randuri)
+GATA. Rezultatele sunt in results/

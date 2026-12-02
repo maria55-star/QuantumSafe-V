@@ -1,0 +1,260 @@
+data/rtl/state_ram.v:122: error: Array raddr_precalc needs an array index here.
+data/rtl/state_ram.v:122: error: Failed to evaluate event expression 'raddr_precalc'.
+data/rtl/state_ram.v:122: error: Array addr_offsets_precalc needs an array index here.
+data/rtl/state_ram.v:122: error: Failed to evaluate event expression 'addr_offsets_precalc'.
+data/rtl/state_ram.v:122: error: Array raddr_precalc needs an array index here.
+data/rtl/state_ram.v:122: error: Failed to evaluate event expression 'raddr_precalc'.
+data/rtl/state_ram.v:122: error: Array addr_offsets_precalc needs an array index here.
+data/rtl/state_ram.v:122: error: Failed to evaluate event expression 'addr_offsets_precalc'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:228: error: Array dout_internal needs an array index here.
+data/rtl/state_ram.v:228: error: Failed to evaluate event expression 'dout_internal'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_0 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_0'.
+data/rtl/state_ram.v:278: error: Array din_ram_wire_1 needs an array index here.
+data/rtl/state_ram.v:278: error: Failed to evaluate event expression 'din_ram_wire_1'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+data/rtl/state_ram.v:379: error: Array dout_ram needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'dout_ram'.
+data/rtl/state_ram.v:379: error: Array waddr_array needs an array index here.
+data/rtl/state_ram.v:379: error: Failed to evaluate event expression 'waddr_array'.
+258 error(s) during elaboration.
+exit=2

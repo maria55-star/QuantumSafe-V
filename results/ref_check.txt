@@ -1,0 +1,7 @@
+empty   agree=True
+abc     agree=True
+word4   agree=True
+msg64   agree=True
+msg135  agree=True
+msg136  agree=True
+toate referintele sunt de acord

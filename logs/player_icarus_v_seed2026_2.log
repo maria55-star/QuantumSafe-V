@@ -1,0 +1,11 @@
+WARNING: tb/player.v:90: $readmemh(data/vectors/v_seed2026_2.hex): Not enough words in the file for the requested range [0:127].
+word 0 got=c1273820 expected=c1273820
+word 1 got=b2566ce1 expected=b2566ce1
+word 2 got=91f249d0 expected=91f249d0
+word 3 got=c1cdb7b5 expected=c1cdb7b5
+word 4 got=a5bc3169 expected=a5bc3169
+word 5 got=1e68205f expected=1e68205f
+word 6 got=36c1eec5 expected=36c1eec5
+word 7 got=dd4c93cb expected=dd4c93cb
+RESULT v_seed2026_2 PASS order=raw total_words=8
+tb/player.v:120: $finish called at 31325000 (1ps)

@@ -1,0 +1,21 @@
+vector_set,simulator,verdict,detail,log_path
+v_abc,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_abc.log
+v_empty,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_empty.log
+v_msg135,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg135.log
+v_msg136,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg136.log
+v_msg64,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_msg64.log
+v_seed2026_0,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_0.log
+v_seed2026_1,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_1.log
+v_seed2026_2,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_2.log
+v_seed2026_3,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_seed2026_3.log
+v_word4,icarus,PASS,order=raw total_words=8,logs/player_icarus_v_word4.log
+v_abc,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_abc.log
+v_empty,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_empty.log
+v_msg135,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg135.log
+v_msg136,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg136.log
+v_msg64,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_msg64.log
+v_seed2026_0,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_0.log
+v_seed2026_1,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_1.log
+v_seed2026_2,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_2.log
+v_seed2026_3,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_seed2026_3.log
+v_word4,verilator,PASS,order=raw total_words=8,logs/player_verilator_v_word4.log

@@ -1,0 +1,10 @@
+word 0 got=55c805e5 expected=55c805e5
+word 1 got=228e22ad expected=228e22ad
+word 2 got=e8b88652 expected=e8b88652
+word 3 got=6a62b2d0 expected=6a62b2d0
+word 4 got=0c288036 expected=0c288036
+word 5 got=ba541e80 expected=ba541e80
+word 6 got=8158f302 expected=8158f302
+word 7 got=fb636391 expected=fb636391
+RESULT v_seed2026_3 PASS order=raw total_words=8
+- tb/player.v:120: Verilog $finish
